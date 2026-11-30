@@ -966,12 +966,12 @@
       "version" : "0.6.2"
     },
     {
-      "build" : "6",
+      "build" : "7",
       "id" : "rupture",
       "kind" : "pkg",
       "min_host" : "Premiere Pro 2026 or later, or After Effects 2024 or later (Apple Silicon)",
       "name" : "Rupture",
-      "notes_url" : "https://github.com/NathanColby/rupture-releases/releases/tag/v1.0.5",
+      "notes_url" : "https://github.com/NathanColby/rupture-releases/releases/tag/v1.0.6",
       "platform_contract" : 1,
       "platforms" : [
         {
@@ -1021,19 +1021,19 @@
           "version" : "1.0.2"
         }
       ],
-      "published" : "2026-11-17",
+      "published" : "2026-11-30",
       "receipt" : "com.nathancolby.rupture",
-      "sha256" : "f7ff44eb8a5fed3150b2dfebdb7c80b9c3ba40ebcd5b1ab0005bc17469a7be02",
+      "sha256" : "3a30dc2caafa5ac84333da2e8101c364041e6b219d5e12cf4082648f654e776f",
       "uninstallers" : [
         {
           "scope" : "product_only",
-          "sha256" : "f5982896dfd361ff60854c0578f0cb463af4c3bf57a900e69df89216ccd5204a",
-          "url" : "https://github.com/NathanColby/rupture-releases/releases/download/v1.0.5/Rupture-Uninstall.pkg"
+          "sha256" : "577571a976d85661c0d7e92378140d8a490b41057e260020f44eaaf02cfa9b6a",
+          "url" : "https://github.com/NathanColby/rupture-releases/releases/download/v1.0.6/Rupture-Uninstall.pkg"
         }
       ],
-      "url" : "https://github.com/NathanColby/rupture-releases/releases/download/v1.0.5/Rupture.pkg",
-      "version" : "1.0.5"
+      "url" : "https://github.com/NathanColby/rupture-releases/releases/download/v1.0.6/Rupture.pkg",
+      "version" : "1.0.6"
     }
   ],
-  "updated" : "2026-11-17T23:10:43Z"
+  "updated" : "2026-11-30T17:45:04Z"
 }
