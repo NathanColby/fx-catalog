@@ -337,12 +337,12 @@
       "version" : "0.2.9"
     },
     {
-      "build" : "8",
+      "build" : "9",
       "id" : "film-altar",
       "kind" : "pkg",
       "min_host" : "Premiere Pro or After Effects 2026 (Apple Silicon)",
       "name" : "Film Altar",
-      "notes_url" : "https://github.com/NathanColby/film-altar-releases/releases/tag/v1.0.7",
+      "notes_url" : "https://github.com/NathanColby/film-altar-releases/releases/tag/v1.0.8",
       "platform_contract" : 1,
       "platforms" : [
         {
@@ -396,18 +396,18 @@
           "version" : "1.0.0"
         }
       ],
-      "published" : "2026-11-30",
+      "published" : "2026-12-08",
       "receipt" : "com.colbymakes.filmaltar",
-      "sha256" : "d9dad33fbda67131dbff0d87f60589bba49669bebf9d92119bed935556ebda4d",
+      "sha256" : "561f12d28033fd20f45ff726871827184add2b130d14a133c877287e80c5f64e",
       "uninstallers" : [
         {
           "scope" : "product_only",
-          "sha256" : "e19d017a44ed731f46b101bc8e2d862806a2fd090968ca2cc00a1c369312d08b",
-          "url" : "https://github.com/NathanColby/film-altar-releases/releases/download/v1.0.7/Film-Altar-Uninstall.pkg"
+          "sha256" : "9cb611874f12ded95558ad4499364cc9b60d82b19d9087c3c5c13bccdc748ac6",
+          "url" : "https://github.com/NathanColby/film-altar-releases/releases/download/v1.0.8/Film-Altar-Uninstall.pkg"
         }
       ],
-      "url" : "https://github.com/NathanColby/film-altar-releases/releases/download/v1.0.7/Film-Altar.pkg",
-      "version" : "1.0.7"
+      "url" : "https://github.com/NathanColby/film-altar-releases/releases/download/v1.0.8/Film-Altar.pkg",
+      "version" : "1.0.8"
     },
     {
       "build" : "20",
@@ -1035,5 +1035,5 @@
       "version" : "1.0.6"
     }
   ],
-  "updated" : "2026-11-30T21:32:28Z"
+  "updated" : "2026-12-08T21:09:23Z"
 }
